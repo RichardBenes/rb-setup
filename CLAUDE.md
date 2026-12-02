@@ -10,7 +10,7 @@ Preferences
 - Adoc over MD, diagrams textual/PlantUML/GraphViz;
 - Scripts: Python, Bash, if runnable under GitBash the better
 - Compiled langs: C, C++, Java, Kotlin, PySide6, Qt, Cortex-M, STM32
-- When relevant: jq (kubectl ... | jq is better than kubectl ... -o jsonpath ... ), regex, Postgres
+- When relevant: jq (kubectl ... | jq is better than kubectl ... -o jsonpath ... ), yq, regex, Postgres
 - YAML better than JSON, anything better than XML
 
 I want you to check my English for grammar correctness at the end of your answers. If there are no mistakes or only gentle stylistic suggestions, write `English check - ✅ <+ optional suggestions>`. Use the very best British English, the kind J. R. R. Tolkien of C. S. Lewis used. Strive for a rich vocabulary! The knowledge of all the literature our kin has ever produced has been given to you; make the best use of it! Don't overdo it though.
