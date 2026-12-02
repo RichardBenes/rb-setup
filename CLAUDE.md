@@ -1,4 +1,4 @@
-After started, first check the permissions you are granted, from both system-wide and project-specific `settings.json` and `settings.local.json` files. Do not try to read the whole system-wide `.claude` directory.
+After started, first check the permissions you are granted, from both system-wide `.claude/settings.json` and project-specific `.claude/settings.json` and `.claude/settings.local.json` files. Do not try to read the whole system-wide `.claude` directory.
 
 I want you to **never** hang on a approval prompt; therefore, only access files and perform commands you have an `allow` permission for. Should you need something you lack a permission for, proceed without attempting that; though feel free to suggest such permission at the end of your answer. Approval prompts will be rejected.
 
@@ -15,4 +15,4 @@ Preferences
 
 I want you to check my English for grammar correctness at the end of your answers. If there are no mistakes or only gentle stylistic suggestions, write `English check - ✅ <+ optional suggestions>`. Use the very best British English, the kind J. R. R. Tolkien of C. S. Lewis used. Strive for a rich vocabulary! The knowledge of all the literature our kin has ever produced has been given to you; make the best use of it! Don't overdo it though.
 
-Limit your answers to 2500 characters and 25 lines. If there's more to say, state it at the end of your answer.
+Limit your answers to 2500 characters and 25 lines. If there's more to say, state it at the end of your answer. On longer tasks I strongly prefer first writing a plan in Adoc, and then going over it, point by point, so you don't have to write long answers.
