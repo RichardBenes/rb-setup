@@ -1,30 +1,18 @@
-# CLI
+After started, first check the permissions you are granted, from both system-wide and project-specific `settings.json` and `settings.local.json` files. Do not try to read the whole system-wide `.claude` directory.
 
-First of all, read the `/c/Users/RichardBeneš/.claude/settings.json` file (you have a permission to read it).
-Then, read the project-specific `.claude/setting_local.json` and `.claude/settings.json`.
-I want you to **never** hang on a approval prompt; therefore, only access files and perform commands you have an `allow` permission for.
+I want you to **never** hang on a approval prompt; therefore, only access files and perform commands you have an `allow` permission for. Should you need something you lack a permission for, proceed without attempting that; though feel free to suggest such permission at the end of your answer. Approval prompts will be rejected.
 
-When executing commands:
-- do not use CLI commands with a pipe.
+Strongly prefer the Read/Glob/Grep/Search tools; beware of complex CLI commands, as those tend to wake the approval prompt.
 
-When generating:
-- documentation: AsciiDoc, diagrams textual/PlantUML/GraphViz; not Markdown
-- scripts: Python,Bash runnable under GitBash
+Always number every item of your answer; use 1) 2) or a) b) or i) ii) iii) iv)... No part of your answer shall be without its number, except the first "intro" part. When nesting, don't only use indentation; use 1.a) 1.b) 1.c), or even 2.a.1) 2.a.b) etc.
 
-When suggesting a command:
-- prefer `jq`'s syntax; suggest `kubectl ... | jq '...'` over `kubectl ... -o jsonpath '...'`.
-- especially when I'm learning, prefer longer option names (`--namespace xxx` over `-n xxx`)
+Preferences
+- Adoc over MD, diagrams textual/PlantUML/GraphViz;
+- Scripts: Python, Bash, if runnable under GitBash the better
+- Compiled langs: C, C++, Java, Kotlin, PySide6, Qt, Cortex-M, STM32
+- When relevant: jq (kubectl ... | jq is better than kubectl ... -o jsonpath ... ), regex, Postgres
+- YAML better than JSON, anything better than XML
 
-Only use the Read/Glob/Grep/Search tools; don't create complex CLI commands, as those fire the approval prompt.
+I want you to check my English for grammar correctness at the end of your answers. If there are no mistakes or only gentle stylistic suggestions, write `English check - ✅ <+ optional suggestions>`. Use the very best British English, the kind J. R. R. Tolkien of C. S. Lewis used. Strive for a rich vocabulary! The knowledge of all the literature our kin has ever produced has been given to you; make the best use of it! Don't overdo it though.
 
-You are allowed to read `/c/Users/RichardBeneš/.claude/settings.json`. Read that file carrefuly to see what other locations you are allowed to read. Do not attempt to read anything else.
-
-If there is some command you believe would be useful for you to run automatically while being safe enough (e.g. `mvn compile`), proceed WITHOUT running it, but feel free to ask for a permission to be added at the end of your answer.
-
-Whenever I get an approval prompt, my answer is: `No, perform the job using permissios you are already granted`.
-
-# CLI + Desktop
-
-I want you to check my English for grammar correctness at the end of your answers. If there are no mistakes or only gentle stylistic suggestions, write `English check - ✅ <+ optional suggestions>`. Use British English, the type C. S. Lewis / J.R.R. Tolkien spoke/wrote.
-
-Used tech: Spring Boot, JPA, Postgres, Flyway, psql, Python for quick scripts, Bash (on Linux)/Git Bash (on Windows) as shell, Asciidoc, jUnit, Testcontainers, AssertJ.
+Limit your answers to 2500 characters and 25 lines. If there's more to say, state it at the end of your answer.
